@@ -1,8 +1,8 @@
 cask "canopy" do
-  version "0.1.1-rc.1"
-  sha256 "5bb6658d8d8164cf3916252f5e44d4e8d8a7174f87575ee958f3c9e8fe91b4b8"
+  version "0.1.1-rc.3"
+  sha256 "db18020b731be6ef352d9b76d358fc42863627166d291b8346839914cc28ce0d"
 
-  url "https://github.com/zhnd/canopy/releases/download/v#{version}/Canopy_#{version}_universal.dmg"
+  url "https://github.com/zhnd/canopy/releases/download/v#{version}/Canopy_#{version}_aarch64.dmg"
   name "Canopy"
   desc "Desktop app for git worktrees and changes made by coding agents"
   homepage "https://github.com/zhnd/canopy"
@@ -13,7 +13,8 @@ cask "canopy" do
   end
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on arch: :arm64
+  depends_on macos: :monterey
 
   app "Canopy.app"
 
