@@ -1,6 +1,6 @@
 cask "alder" do
-  version "0.1.1-rc.4"
-  sha256 "3b2d4eb3210aef413c6a37d03fd33d2cdb72016cb607636a7971ef3057b5cff2"
+  version "0.1.1"
+  sha256 "6fd8c3662c8953a3f9ae4afbc450c1843b40232e4ad099e733d7a2863745a330"
 
   url "https://github.com/zhnd/alder/releases/download/v#{version}/Alder_#{version}_aarch64.dmg"
   name "Alder"
@@ -21,8 +21,6 @@ cask "alder" do
   caveats <<~EOS
     Alder is not notarized by Apple. If macOS blocks opening the app, run:
       xattr -dr com.apple.quarantine /Applications/Alder.app
-    Or install with --no-quarantine:
-      brew install --cask --no-quarantine zhnd/tap/alder
   EOS
 
   zap trash: [
