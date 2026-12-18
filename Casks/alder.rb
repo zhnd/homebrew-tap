@@ -1,6 +1,6 @@
 cask "alder" do
-  version "0.1.3"
-  sha256 "f0cd527df8fc70efa51f0d6851a9d4dae6c505c13f7e9bc0e9584b45369473f0"
+  version "0.2.0"
+  sha256 "a17923892f8998ff2c9a97a056af05dc24edf5f3f9308fdc1619738234956612"
 
   url "https://github.com/zhnd/alder/releases/download/v#{version}/Alder_#{version}_aarch64.dmg"
   name "Alder"
