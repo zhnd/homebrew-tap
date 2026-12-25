@@ -5,11 +5,17 @@ Personal [Homebrew](https://brew.sh) tap for `zhnd`'s apps.
 ## Install Alder
 
 ```sh
-brew install --cask --no-quarantine zhnd/tap/alder
+brew install --cask zhnd/tap/alder
 ```
 
 ## Install Rubric
 
 ```sh
-brew install --cask --no-quarantine zhnd/tap/rubric
+brew install --cask zhnd/tap/rubric
 ```
+
+> These apps are not notarized by Apple. If macOS blocks opening an app after installation, run:
+>
+> ```sh
+> xattr -dr com.apple.quarantine /Applications/<App>.app
+> ```
